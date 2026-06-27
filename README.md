@@ -5,4 +5,6 @@
 | # | Problem | Solution |
 |---|---------|----------|
 | 1 | Nene's Game | [Link](./nene-game.py) |
-| 2 | min or sum | [Link](./min-or-sum.py) |
+| 2 | Min or sum | [Link](./min-or-sum.py) |
+| 3 | Only one digit | [Link](./only-one-digit.py) |
+| 4 | Homework | [Link](./homework.py) |
