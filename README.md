@@ -8,3 +8,4 @@
 | 2 | Min or sum | [Link](./min-or-sum.py) |
 | 3 | Only one digit | [Link](./only-one-digit.py) |
 | 4 | Homework | [Link](./homework.py) |
+| 5 | Turtle math | [Link](./turtle-math.py) |
