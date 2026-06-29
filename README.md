@@ -9,3 +9,5 @@
 | 3 | Only one digit | [Link](./only-one-digit.py) |
 | 4 | Homework | [Link](./homework.py) |
 | 5 | Turtle math | [Link](./turtle-math.py) |
+| 6 | Game with Integers | [Link](./game-with-integers.py) |
+| 7 | Painting two colors | [Link](./game-with-integers.py) |
