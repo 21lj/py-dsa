@@ -13,3 +13,4 @@
 | 7 | Painting two colors | [Link](./game-with-integers.py) |
 | 8 | Dr. TC | [Link](./dr-tc.py) |
 | 9 | Kamika and the Sheep | [Link](./kamika-and-sheep.py) |
+| 10 | Valid Palindrome | [Link](./valid-palindrome.py) |
